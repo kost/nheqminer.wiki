@@ -1,5 +1,6 @@
 thanks to louiseth1 on OCT 30TH, 2016, original on [pastebin](http://pastebin.com/jpd383X7)
 
+`
 CPU: model name : Intel(R) Core(TM) i3-2100 CPU @ 3.10GHz - 5.50667 H/s - 10.3967 Sol/s
 CPU: model name : Intel(R) Xeon(R) CPU E3-1230 V2 @ 3.30GHz - 11.16 H/s - 21.16 Sol/s
 CPU: model name : Intel(R) Core(TM) i7-2600K CPU @ 3.40GHz - 6.93667 H/s - 13.18 Sol/s
@@ -100,3 +101,4 @@ CPU: model name : Intel(R) Xeon(R) CPU E5-2603 0 @ 1.80GHz - 3.92667 H/s - 7.443
 CPU: model name : Intel(R) Xeon(R) CPU E5506 @ 2.13GHz - 3.16333 H/s - 5.86333 Sol/s
 CPU: model name : Intel(R) Xeon(R) CPU E5506 @ 2.13GHz - 3.16667 H/s - 6.01333 Sol/s
 CPU: model name : Intel(R) Xeon(R) CPU E5506 @ 2.13GHz - 3.15333 H/s - 5.94333 Sol/s
+`
